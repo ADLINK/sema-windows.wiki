@@ -2,4 +2,4 @@
 
 Here, you can find the installation documentation on installing SEMA for EC and BMC on Windows.
 
-1. [Installing SEMA on Windows]()
+1. [Installing SEMA]()
