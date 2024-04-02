@@ -1,1 +1,0 @@
-- [Installing SEMA](https://github.com/kkraman02/sema-windows/wiki/SEMAInstallationGuideForWindows)
